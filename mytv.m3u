@@ -25,8 +25,6 @@ http://192.168.8.1:4025/rtp/232.84.2.34:10612
 http://192.168.8.1:4025/rtp/232.84.2.35:10618
 #EXTINF:0 tvg-id="vtv10" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png",VTV10
 http://192.168.8.1:4025/rtp/232.84.1.119:10266
-#EXTINF:0 tvg-id="vtv10" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png",VTV10
-http://192.168.8.1:4025/rtp/232.84.1.42:8226
 #EXTINF:0 tvg-id="vietnamtoday" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png",Vietnam Today
 http://192.168.8.1:4025/rtp/232.84.2.181:10290
 #EXTINF:0 tvg-id="htv1" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
