@@ -153,7 +153,7 @@ http://192.168.8.1:4025/rtp/232.84.3.101:10648
 http://192.168.8.1:4025/rtp/232.84.1.58:8328
 #EXTINF:0 tvg-id="kbsworld" tvg-logo="https://i.imgur.com/vylHBC8.png",KBS World
 http://192.168.8.1:4025/rtp/232.84.2.136:9612
-#EXTINF:0 tvg-id="musicbox" tvg-logo="https://i.imgur.com/DoCK1GY.png",Music Box (HD 8.5Mbps)
+#EXTINF:0 tvg-id="musicbox" tvg-logo="https://i.imgur.com/DoCK1GY.png",Music Box
 http://192.168.8.1:4025/rtp/232.84.1.13:8052
 #EXTINF:0 tvg-id="nhkworld" tvg-logo="https://i.imgur.com/Et3vExm.png",NHK World Japan
 http://192.168.8.1:4025/rtp/232.84.1.72:8406
