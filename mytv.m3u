@@ -1,171 +1,171 @@
 #EXTM3U url-tvg="https://epg.io.vn/epgc.xml"
 #EXTINF:0 tvg-id="thanhhoa" tvg-logo="https://i.imgur.com/NlOwltd.png",Thanh Hóa
-http://192.168.8.1:4025/rtp/232.84.3.198:11110
+rtp://@232.84.3.198:11110
 #EXTINF:0 tvg-id="vtv1hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV1.png",VTV1
-http://192.168.8.1:4025/rtp/232.84.1.117:10254
+rtp://@232.84.1.117:10254
 #EXTINF:0 tvg-id="vtv2hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV2.png",VTV2
-http://192.168.8.1:4025/rtp/232.84.2.31:10594
+rtp://@232.84.2.31:10594
 #EXTINF:0 tvg-id="vtv3hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV3.png",VTV3
-http://192.168.8.1:4025/rtp/232.84.1.118:10260
+rtp://@232.84.1.118:10260
 #EXTINF:0 tvg-id="vtv4hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV4.png",VTV4
-http://192.168.8.1:4025/rtp/232.84.3.106:10600
+rtp://@232.84.3.106:10600
 #EXTINF:0 tvg-id="vtv5hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5.png",VTV5
-http://192.168.8.1:4025/rtp/232.84.2.33:10606
+rtp://@232.84.2.33:10606
 #EXTINF:0 tvg-id="vtv5hdtn" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TN.png",VTV5 Tây Nguyên
-http://192.168.8.1:4025/rtp/232.84.3.66:11656
+rtp://@232.84.3.66:11656
 #EXTINF:0 tvg-id="vtv5hdtnb" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TNB.png",VTV5 Tây Nam Bộ
-http://192.168.8.1:4025/rtp/232.84.3.86:11542
+rtp://@232.84.3.86:11542
 #EXTINF:0 tvg-id="vtv6hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV6.png",VTV6
-http://192.168.8.1:4025/rtp/232.84.3.18:11944
+rtp://@232.84.3.18:11944
 #EXTINF:0 tvg-id="vtv7hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV7.png",VTV7
-http://192.168.8.1:4025/rtp/232.84.2.202:10996
+rtp://@232.84.2.202:10996
 #EXTINF:0 tvg-id="vtv8hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV8.png",VTV8
-http://192.168.8.1:4025/rtp/232.84.2.34:10612
+rtp://@232.84.2.34:10612
 #EXTINF:0 tvg-id="vtv9hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV9.png",VTV9
-http://192.168.8.1:4025/rtp/232.84.2.35:10618
+rtp://@232.84.2.35:10618
 #EXTINF:0 tvg-id="vtv10" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png",VTV10
-http://192.168.8.1:4025/rtp/232.84.1.119:10266
+rtp://@232.84.1.119:10266
 #EXTINF:0 tvg-id="vietnamtoday" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png",Vietnam Today
-http://192.168.8.1:4025/rtp/232.84.2.181:10290
+rtp://@232.84.2.181:10290
 #EXTINF:0 tvg-id="htv1" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
-http://192.168.8.1:4025/rtp/232.84.3.57:11710
+rtp://@232.84.3.57:11710
 #EXTINF:0 tvg-id="htv2hd" tvg-logo="https://i.imgur.com/f3KlwDX.png",HTV2 - Vie Channel
-http://192.168.8.1:4025/rtp/232.84.2.182:9306
+rtp://@232.84.2.182:9306
 #EXTINF:0 tvg-id="htv3" tvg-logo="https://i.imgur.com/2iE01Ca.png",HTV3
-http://192.168.8.1:4025/rtp/232.84.3.56:11716
+rtp://@232.84.3.56:11716
 #EXTINF:0 tvg-id="htv4" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV4.png",HTV4
-http://192.168.8.1:4025/rtp/232.84.3.55:11722
+rtp://@232.84.3.55:11722
 #EXTINF:0 tvg-id="htv5" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png",HTV5 - Bchannel
-http://192.168.8.1:4025/rtp/232.84.3.199:11116
+rtp://@232.84.3.199:11116
 #EXTINF:0 tvg-id="htv7hd" tvg-logo="https://i.imgur.com/RSlvzAs.png",HTV7
-http://192.168.8.1:4025/rtp/232.84.1.223:9312
+rtp://@232.84.1.223:9312
 #EXTINF:0 tvg-id="htv9hd" tvg-logo="https://i.imgur.com/wdS7Cr9.png",HTV9
-http://192.168.8.1:4025/rtp/232.84.1.224:9318
+rtp://@232.84.1.224:9318
 #EXTINF:0 tvg-id="htvthethaohd" tvg-logo="https://i.imgur.com/z7NOxJ3.png",HTV Thể Thao
-http://192.168.8.1:4025/rtp/232.84.3.88:11524
+rtp://@232.84.3.88:11524
 #EXTINF:0 tvg-id="htvccanhachd" tvg-logo="https://i.imgur.com/ZHVkEIC.png",HTVC Ca Nhạc
-http://192.168.8.1:4025/rtp/232.84.3.54:11728
+rtp://@232.84.3.54:11728
 #EXTINF:0 tvg-id="htvcdulichhd" tvg-logo="https://i.imgur.com/XxIO0E0.png",HTVC Du Lịch và Cuộc Sống
-http://192.168.8.1:4025/rtp/232.84.3.53:11734
+rtp://@232.84.3.53:11734
 #EXTINF:0 tvg-id="htvcgiadinhhd" tvg-logo="https://i.imgur.com/KxWRNH6.png",HTVC Gia Đình
-http://192.168.8.1:4025/rtp/232.84.3.52:11740
+rtp://@232.84.3.52:11740
 #EXTINF:0 tvg-id="htvcphimhd" tvg-logo="https://i.imgur.com/SXV3ya9.png",HTVC Phim
-http://192.168.8.1:4025/rtp/232.84.2.133:9594
+rtp://@232.84.2.133:9594
 #EXTINF:0 tvg-id="htvcphunuhd" tvg-logo="https://i.imgur.com/PLliKL6.png",HTVC Phụ Nữ
-http://192.168.8.1:4025/rtp/232.84.3.51:11746
+rtp://@232.84.3.51:11746
 #EXTINF:0 tvg-id="htvcplushd" tvg-logo="https://i.imgur.com/SQ9cLJj.png",HTVC Plus
-http://192.168.8.1:4025/rtp/232.84.3.245:11392
+rtp://@232.84.3.245:11392
 #EXTINF:0 tvg-id="htvcthuanviet" tvg-logo="https://i.imgur.com/xmISDWo.png",HTVC Thuần Việt
-http://192.168.8.1:4025/rtp/232.84.2.134:9600
+rtp://@232.84.2.134:9600
 #EXTINF:0 tvg-id="onbibi" tvg-logo="https://i.imgur.com/YFmPo7l.png",ON BiBi
-http://192.168.8.1:4025/rtp/232.84.3.217:11224
+rtp://@232.84.3.217:11224
 #EXTINF:0 tvg-id="oncine" tvg-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
-http://192.168.8.1:4025/rtp/232.84.3.72:11620
+rtp://@232.84.3.72:11620
 #EXTINF:0 tvg-id="onechannel" tvg-logo="https://i.imgur.com/87JEXEQ.png",ON E Channel
-http://192.168.8.1:4025/rtp/232.84.3.76:11596
+rtp://@232.84.3.76:11596
 #EXTINF:0 tvg-id="onfootball" tvg-logo="https://i.imgur.com/WAxiIfP.png",ON Football
-http://192.168.8.1:4025/rtp/232.84.3.243:11380
+rtp://@232.84.3.243:11380
 #EXTINF:0 tvg-id="ongolf" tvg-logo="https://i.imgur.com/BGF2I58.png",ON Golf
-http://192.168.8.1:4025/rtp/232.84.3.244:11386
+rtp://@232.84.3.244:11386
 #EXTINF:0 tvg-id="oninfotv" tvg-logo="https://i.imgur.com/jp57P0v.png",ON Info TV
-http://192.168.8.1:4025/rtp/232.84.3.73:11614
+rtp://@232.84.3.73:11614
 #EXTINF:0 tvg-id="onkids" tvg-logo="https://i.imgur.com/Y2SzhHG.png",ON Kids
-http://192.168.8.1:4025/rtp/232.84.3.41:11806
+rtp://@232.84.3.41:11806
 #EXTINF:0 tvg-id="onlife" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life
-http://192.168.8.1:4025/rtp/232.84.3.40:11812
+rtp://@232.84.3.40:11812
 #EXTINF:0 tvg-id="onmovies" tvg-logo="https://i.imgur.com/765Y3jw.png",ON Movies
-http://192.168.8.1:4025/rtp/232.84.2.190:10924
+rtp://@232.84.2.190:10924
 #EXTINF:0 tvg-id="onmusic" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music
-http://192.168.8.1:4025/rtp/232.84.3.70:11632
+rtp://@232.84.3.70:11632
 #EXTINF:0 tvg-id="ono2tv" tvg-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV
-http://192.168.8.1:4025/rtp/232.84.3.74:11608
+rtp://@232.84.3.74:11608
 #EXTINF:0 tvg-id="onphimviet" tvg-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt
-http://192.168.8.1:4025/rtp/232.84.3.77:11590
+rtp://@232.84.3.77:11590
 #EXTINF:0 tvg-id="onsports" tvg-logo="https://i.imgur.com/moYwxwf.png",ON Sports
-http://192.168.8.1:4025/rtp/232.84.3.242:11374
+rtp://@232.84.3.242:11374
 #EXTINF:0 tvg-id="onsportsnews" tvg-logo="https://i.imgur.com/wpRXpJg.png",ON Sports News
-http://192.168.8.1:4025/rtp/232.84.2.193:10942
+rtp://@232.84.2.193:10942
 #EXTINF:0 tvg-id="onsportsplus" tvg-logo="https://i.imgur.com/cFs8OVb.png",ON Sports+
-http://192.168.8.1:4025/rtp/232.84.3.75:11602
+rtp://@232.84.3.75:11602
 #EXTINF:0 tvg-id="onstyle" tvg-logo="https://i.imgur.com/6LQ0Z1O.png",ON Style TV
-http://192.168.8.1:4025/rtp/232.84.3.71:11626
+rtp://@232.84.3.71:11626
 #EXTINF:0 tvg-id="ontrending" tvg-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV
-http://192.168.8.1:4025/rtp/232.84.3.69:11638
+rtp://@232.84.3.69:11638
 #EXTINF:0 tvg-id="onvfamily" tvg-logo="https://i.imgur.com/R82M53x.png",ON VFamily
-http://192.168.8.1:4025/rtp/232.84.3.68:11644
+rtp://@232.84.3.68:11644
 #EXTINF:0 tvg-id="onviedramas" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie Dramas
-http://192.168.8.1:4025/rtp/232.84.3.218:11230
+rtp://@232.84.3.218:11230
 #EXTINF:0 tvg-id="onviegiaitri" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giải Trí
-http://192.168.8.1:4025/rtp/232.84.3.78:11584
+rtp://@232.84.3.78:11584
 #EXTINF:0 tvg-id="abcaustralia" tvg-logo="https://i.imgur.com/UI80qhw.png",ABC Australia
-http://192.168.8.1:4025/rtp/232.84.3.125:10434
+rtp://@232.84.3.125:10434
 #EXTINF:0 tvg-id="axnhd" tvg-logo="https://i.imgur.com/Rwm7Lod.png",AXN
-http://192.168.8.1:4025/rtp/232.84.3.121:10660
+rtp://@232.84.3.121:10660
 #EXTINF:0 tvg-id="animalhd" tvg-logo="https://i.imgur.com/TBgGuJy.png",Animal Planet
-http://192.168.8.1:4025/rtp/232.84.3.61:11686
+rtp://@232.84.3.61:11686
 #EXTINF:0 tvg-id="afnhd" tvg-logo="https://i.imgur.com/KL9oaqc.png",Asian Food Network
-http://192.168.8.1:4025/rtp/232.84.2.129:9570
+rtp://@232.84.2.129:9570
 #EXTINF:0 tvg-id="bbccbeebies" tvg-logo="https://i.imgur.com/0t99xJZ.png",BBC CBeeBies
-http://192.168.8.1:4025/rtp/232.84.3.65:11662
+rtp://@232.84.3.65:11662
 #EXTINF:0 tvg-id="bbcearth" tvg-logo="https://i.imgur.com/qUiM77S.png",BBC Earth
-http://192.168.8.1:4025/rtp/232.84.3.226:11278
+rtp://@232.84.3.226:11278
 #EXTINF:0 tvg-id="bbclifestyle" tvg-logo="https://i.imgur.com/i7aYwdZ.png",BBC Lifestyle
-http://192.168.8.1:4025/rtp/232.84.3.225:11272
+rtp://@232.84.3.225:11272
 #EXTINF:0 tvg-id="bbcworldnews" tvg-logo="https://i.imgur.com/hsByQfe.png",BBC News
-http://192.168.8.1:4025/rtp/232.84.3.224:11266
+rtp://@232.84.3.224:11266
 #EXTINF:0 tvg-id="bloomberg" tvg-logo="https://i.imgur.com/rxFZgIK.png",Bloomberg
-http://192.168.8.1:4025/rtp/232.84.3.157:10696
+rtp://@232.84.3.157:10696
 #EXTINF:0 tvg-id="boxhits" tvg-logo="https://i.imgur.com/kL9ubfw.png",Box Hits
-http://192.168.8.1:4025/rtp/232.84.1.77:8436
+rtp://@232.84.1.77:8436
 #EXTINF:0 tvg-id="cna" tvg-logo="https://i.imgur.com/RIQE8kA.png",CNA
-http://192.168.8.1:4025/rtp/232.84.2.55:10540
+rtp://@232.84.2.55:10540
 #EXTINF:0 tvg-id="cnbc" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNBC.png",CNBC
-http://192.168.8.1:4025/rtp/232.84.3.179:10488
+rtp://@232.84.3.179:10488
 #EXTINF:0 tvg-id="cnn" tvg-logo="https://i.imgur.com/RCd9AM9.png",CNN
-http://192.168.8.1:4025/rtp/232.84.3.153:10690
+rtp://@232.84.3.153:10690
 #EXTINF:0 tvg-id="cartoonhd" tvg-logo="https://i.imgur.com/6oXQdBZ.png",Cartoon Network
-http://192.168.8.1:4025/rtp/232.84.3.62:11680
+rtp://@232.84.3.62:11680
 #EXTINF:0 tvg-id="cinemaworldhd" tvg-logo="https://i.imgur.com/vFVxJx4.png",Cinema World
-http://192.168.8.1:4025/rtp/232.84.3.64:11668
+rtp://@232.84.3.64:11668
 #EXTINF:0 tvg-id="cinemaxhd" tvg-logo="https://i.imgur.com/NzROY7r.png",Cinemax
-http://192.168.8.1:4025/rtp/232.84.3.117:10654
+rtp://@232.84.3.117:10654
 #EXTINF:0 tvg-id="dw" tvg-logo="https://i.imgur.com/Ppi36a4.png",DW
-http://192.168.8.1:4025/rtp/232.84.2.233:10416
+rtp://@232.84.2.233:10416
 #EXTINF:0 tvg-id="davinci" tvg-logo="https://i.imgur.com/t9fzARL.png",Da Vinci
-http://192.168.8.1:4025/rtp/232.84.2.131:9582
+rtp://@232.84.2.131:9582
 #EXTINF:0 tvg-id="discoveryasiahd" tvg-logo="https://i.imgur.com/STCTI1F.png",Discovery Asia
-http://192.168.8.1:4025/rtp/232.84.3.219:11236
+rtp://@232.84.3.219:11236
 #EXTINF:0 tvg-id="discoveryhd" tvg-logo="https://i.imgur.com/2JR5vSZ.png",Discovery
-http://192.168.8.1:4025/rtp/232.84.3.132:10528
+rtp://@232.84.3.132:10528
 #EXTINF:0 tvg-id="dmax" tvg-logo="https://i.imgur.com/vHmt91V.png",DMAX
-http://192.168.8.1:4025/rtp/232.84.1.1:7980
+rtp://@232.84.1.1:7980
 #EXTINF:0 tvg-id="dragontv" tvg-logo="https://i.imgur.com/OKvk2mU.png",Dragon TV
-http://192.168.8.1:4025/rtp/232.84.3.185:11032
+rtp://@232.84.3.185:11032
 #EXTINF:0 tvg-id="dreamworks" tvg-logo="https://i.imgur.com/N69Cori.png",Dreamworks
-http://192.168.8.1:4025/rtp/232.84.3.227:11284
+rtp://@232.84.3.227:11284
 #EXTINF:0 tvg-id="fashionhd" tvg-logo="https://i.imgur.com/ALDt1JX.png",FashionTV
-http://192.168.8.1:4025/rtp/232.84.2.52:10522
+rtp://@232.84.2.52:10522
 #EXTINF:0 tvg-id="france24eng" tvg-logo="https://i.imgur.com/YF2zMTz.png",France 24
-http://192.168.8.1:4025/rtp/232.84.2.151:10726
+rtp://@232.84.2.151:10726
 #EXTINF:0 tvg-id="hbohd" tvg-logo="https://i.imgur.com/7nIUtCU.png",HBO
-http://192.168.8.1:4025/rtp/232.84.3.101:10648
+rtp://@232.84.3.101:10648
 #EXTINF:0 tvg-id="hollywood" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Hollywood_Classics.png",Hollywood Classics
-http://192.168.8.1:4025/rtp/232.84.1.58:8328
+rtp://@232.84.1.58:8328
 #EXTINF:0 tvg-id="kbsworld" tvg-logo="https://i.imgur.com/vylHBC8.png",KBS World
-http://192.168.8.1:4025/rtp/232.84.2.136:9612
+rtp://@232.84.2.136:9612
 #EXTINF:0 tvg-id="musicbox" tvg-logo="https://i.imgur.com/DoCK1GY.png",Music Box
-http://192.168.8.1:4025/rtp/232.84.1.13:8052
+rtp://@232.84.1.13:8052
 #EXTINF:0 tvg-id="nhkworld" tvg-logo="https://i.imgur.com/Et3vExm.png",NHK World Japan
-http://192.168.8.1:4025/rtp/232.84.1.72:8406
+rtp://@232.84.1.72:8406
 #EXTINF:0 tvg-id="outdoorhd" tvg-logo="https://i.imgur.com/x4zXtYX.png",Outdoor
-http://192.168.8.1:4025/rtp/232.84.1.107:10218
+rtp://@232.84.1.107:10218
 #EXTINF:0 tvg-id="spotv1" tvg-logo="https://i.imgur.com/hXYkO7B.png",SPOTV
-http://192.168.8.1:4025/rtp/232.84.3.49:11758
+rtp://@232.84.3.49:11758
 #EXTINF:0 tvg-id="spotv2" tvg-logo="https://i.imgur.com/EBKmDBi.png",SPOTV2
-http://192.168.8.1:4025/rtp/232.84.3.129:10672
+rtp://@232.84.3.129:10672
 #EXTINF:0 tvg-id="tlchd" tvg-logo="https://i.imgur.com/ZStxdQI.png",Travel Living
-http://192.168.8.1:4025/rtp/232.84.3.156:10708
+rtp://@232.84.3.156:10708
 #EXTINF:0 tvg-id="warnertvhd" tvg-logo="https://i.imgur.com/B9AVT2i.png",WBTV
-http://192.168.8.1:4025/rtp/232.84.3.63:11674
+rtp://@232.84.3.63:11674
 #EXTINF:0 tvg-id="woman" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/WOMAN.png",Woman
-http://192.168.8.1:4025/rtp/232.84.1.59:8334
+rtp://@232.84.1.59:8334
