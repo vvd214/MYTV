@@ -1,171 +1,171 @@
 #EXTM3U url-tvg="https://epg.io.vn/epgc.xml"
-#EXTINF:0 tvg-id="thanhhoa" tvg-logo="https://i.imgur.com/NlOwltd.png" tvg-chno="1",Thanh Hóa
+#EXTINF:0 tvh-epg="disable" tvg-id="thanhhoa" tvg-logo="https://i.imgur.com/NlOwltd.png" tvg-chno="1",Thanh Hóa
 rtp://@232.84.3.198:11110
-#EXTINF:0 tvg-id="vtv1hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV1.png" tvg-chno="2",VTV1
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv1hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV1.png" tvg-chno="2",VTV1
 rtp://@232.84.1.117:10254
-#EXTINF:0 tvg-id="vtv2hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV2.png" tvg-chno="3",VTV2
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv2hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV2.png" tvg-chno="3",VTV2
 rtp://@232.84.2.31:10594
-#EXTINF:0 tvg-id="vtv3hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV3.png" tvg-chno="4",VTV3
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv3hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV3.png" tvg-chno="4",VTV3
 rtp://@232.84.1.118:10260
-#EXTINF:0 tvg-id="vtv4hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV4.png" tvg-chno="5",VTV4
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv4hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV4.png" tvg-chno="5",VTV4
 rtp://@232.84.3.106:10600
-#EXTINF:0 tvg-id="vtv5hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5.png" tvg-chno="6",VTV5
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv5hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5.png" tvg-chno="6",VTV5
 rtp://@232.84.2.33:10606
-#EXTINF:0 tvg-id="vtv5hdtn" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TN.png" tvg-chno="7",VTV5 Tây Nguyên
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv5hdtn" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TN.png" tvg-chno="7",VTV5 Tây Nguyên
 rtp://@232.84.3.66:11656
-#EXTINF:0 tvg-id="vtv5hdtnb" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TNB.png" tvg-chno="8",VTV5 Tây Nam Bộ
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv5hdtnb" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV5_TNB.png" tvg-chno="8",VTV5 Tây Nam Bộ
 rtp://@232.84.3.86:11542
-#EXTINF:0 tvg-id="vtv6hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV6.png" tvg-chno="9",VTV6
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv6hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV6.png" tvg-chno="9",VTV6
 rtp://@232.84.3.18:11944
-#EXTINF:0 tvg-id="vtv7hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV7.png" tvg-chno="10",VTV7
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv7hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV7.png" tvg-chno="10",VTV7
 rtp://@232.84.2.202:10996
-#EXTINF:0 tvg-id="vtv8hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV8.png" tvg-chno="11",VTV8
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv8hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV8.png" tvg-chno="11",VTV8
 rtp://@232.84.2.34:10612
-#EXTINF:0 tvg-id="vtv9hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV9.png" tvg-chno="12",VTV9
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv9hd" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV9.png" tvg-chno="12",VTV9
 rtp://@232.84.2.35:10618
-#EXTINF:0 tvg-id="vtv10" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png" tvg-chno="13",VTV10
+#EXTINF:0 tvh-epg="disable" tvg-id="vtv10" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png" tvg-chno="13",VTV10
 rtp://@232.84.1.119:10266
-#EXTINF:0 tvg-id="vietnamtoday" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png" tvg-chno="14",Vietnam Today
+#EXTINF:0 tvh-epg="disable" tvg-id="vietnamtoday" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png" tvg-chno="14",Vietnam Today
 rtp://@232.84.2.181:10290
-#EXTINF:0 tvg-id="htv1" tvg-logo="https://i.imgur.com/oLm4dbV.png" tvg-chno="15",HTV1
+#EXTINF:0 tvh-epg="disable" tvg-id="htv1" tvg-logo="https://i.imgur.com/oLm4dbV.png" tvg-chno="15",HTV1
 rtp://@232.84.3.57:11710
-#EXTINF:0 tvg-id="htv2hd" tvg-logo="https://i.imgur.com/f3KlwDX.png" tvg-chno="16",HTV2 - Vie Channel
+#EXTINF:0 tvh-epg="disable" tvg-id="htv2hd" tvg-logo="https://i.imgur.com/f3KlwDX.png" tvg-chno="16",HTV2 - Vie Channel
 rtp://@232.84.2.182:9306
-#EXTINF:0 tvg-id="htv3" tvg-logo="https://i.imgur.com/2iE01Ca.png" tvg-chno="17",HTV3
+#EXTINF:0 tvh-epg="disable" tvg-id="htv3" tvg-logo="https://i.imgur.com/2iE01Ca.png" tvg-chno="17",HTV3
 rtp://@232.84.3.56:11716
-#EXTINF:0 tvg-id="htv4" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV4.png" tvg-chno="18",HTV4
+#EXTINF:0 tvh-epg="disable" tvg-id="htv4" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV4.png" tvg-chno="18",HTV4
 rtp://@232.84.3.55:11722
-#EXTINF:0 tvg-id="htv5" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png" tvg-chno="19",HTV5 - Bchannel
+#EXTINF:0 tvh-epg="disable" tvg-id="htv5" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png" tvg-chno="19",HTV5 - Bchannel
 rtp://@232.84.3.199:11116
-#EXTINF:0 tvg-id="htv7hd" tvg-logo="https://i.imgur.com/RSlvzAs.png" tvg-chno="20",HTV7
+#EXTINF:0 tvh-epg="disable" tvg-id="htv7hd" tvg-logo="https://i.imgur.com/RSlvzAs.png" tvg-chno="20",HTV7
 rtp://@232.84.1.223:9312
-#EXTINF:0 tvg-id="htv9hd" tvg-logo="https://i.imgur.com/wdS7Cr9.png" tvg-chno="21",HTV9
+#EXTINF:0 tvh-epg="disable" tvg-id="htv9hd" tvg-logo="https://i.imgur.com/wdS7Cr9.png" tvg-chno="21",HTV9
 rtp://@232.84.1.224:9318
-#EXTINF:0 tvg-id="htvthethaohd" tvg-logo="https://i.imgur.com/z7NOxJ3.png" tvg-chno="22",HTV Thể Thao
+#EXTINF:0 tvh-epg="disable" tvg-id="htvthethaohd" tvg-logo="https://i.imgur.com/z7NOxJ3.png" tvg-chno="22",HTV Thể Thao
 rtp://@232.84.3.88:11524
-#EXTINF:0 tvg-id="htvccanhachd" tvg-logo="https://i.imgur.com/ZHVkEIC.png" tvg-chno="23",HTVC Ca Nhạc
+#EXTINF:0 tvh-epg="disable" tvg-id="htvccanhachd" tvg-logo="https://i.imgur.com/ZHVkEIC.png" tvg-chno="23",HTVC Ca Nhạc
 rtp://@232.84.3.54:11728
-#EXTINF:0 tvg-id="htvcdulichhd" tvg-logo="https://i.imgur.com/XxIO0E0.png" tvg-chno="24",HTVC Du Lịch và Cuộc Sống
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcdulichhd" tvg-logo="https://i.imgur.com/XxIO0E0.png" tvg-chno="24",HTVC Du Lịch và Cuộc Sống
 rtp://@232.84.3.53:11734
-#EXTINF:0 tvg-id="htvcgiadinhhd" tvg-logo="https://i.imgur.com/KxWRNH6.png" tvg-chno="25",HTVC Gia Đình
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcgiadinhhd" tvg-logo="https://i.imgur.com/KxWRNH6.png" tvg-chno="25",HTVC Gia Đình
 rtp://@232.84.3.52:11740
-#EXTINF:0 tvg-id="htvcphimhd" tvg-logo="https://i.imgur.com/SXV3ya9.png" tvg-chno="26",HTVC Phim
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcphimhd" tvg-logo="https://i.imgur.com/SXV3ya9.png" tvg-chno="26",HTVC Phim
 rtp://@232.84.2.133:9594
-#EXTINF:0 tvg-id="htvcphunuhd" tvg-logo="https://i.imgur.com/PLliKL6.png" tvg-chno="27",HTVC Phụ Nữ
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcphunuhd" tvg-logo="https://i.imgur.com/PLliKL6.png" tvg-chno="27",HTVC Phụ Nữ
 rtp://@232.84.3.51:11746
-#EXTINF:0 tvg-id="htvcplushd" tvg-logo="https://i.imgur.com/SQ9cLJj.png" tvg-chno="28",HTVC Plus
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcplushd" tvg-logo="https://i.imgur.com/SQ9cLJj.png" tvg-chno="28",HTVC Plus
 rtp://@232.84.3.245:11392
-#EXTINF:0 tvg-id="htvcthuanviet" tvg-logo="https://i.imgur.com/xmISDWo.png" tvg-chno="29",HTVC Thuần Việt
+#EXTINF:0 tvh-epg="disable" tvg-id="htvcthuanviet" tvg-logo="https://i.imgur.com/xmISDWo.png" tvg-chno="29",HTVC Thuần Việt
 rtp://@232.84.2.134:9600
-#EXTINF:0 tvg-id="onbibi" tvg-logo="https://i.imgur.com/YFmPo7l.png" tvg-chno="30",ON BiBi
+#EXTINF:0 tvh-epg="disable" tvg-id="onbibi" tvg-logo="https://i.imgur.com/YFmPo7l.png" tvg-chno="30",ON BiBi
 rtp://@232.84.3.217:11224
-#EXTINF:0 tvg-id="oncine" tvg-logo="https://i.imgur.com/6f9ngwY.png" tvg-chno="31",ON Cine
+#EXTINF:0 tvh-epg="disable" tvg-id="oncine" tvg-logo="https://i.imgur.com/6f9ngwY.png" tvg-chno="31",ON Cine
 rtp://@232.84.3.72:11620
-#EXTINF:0 tvg-id="onechannel" tvg-logo="https://i.imgur.com/87JEXEQ.png" tvg-chno="32",ON E Channel
+#EXTINF:0 tvh-epg="disable" tvg-id="onechannel" tvg-logo="https://i.imgur.com/87JEXEQ.png" tvg-chno="32",ON E Channel
 rtp://@232.84.3.76:11596
-#EXTINF:0 tvg-id="onfootball" tvg-logo="https://i.imgur.com/WAxiIfP.png" tvg-chno="33",ON Football
+#EXTINF:0 tvh-epg="disable" tvg-id="onfootball" tvg-logo="https://i.imgur.com/WAxiIfP.png" tvg-chno="33",ON Football
 rtp://@232.84.3.243:11380
-#EXTINF:0 tvg-id="ongolf" tvg-logo="https://i.imgur.com/BGF2I58.png" tvg-chno="34",ON Golf
+#EXTINF:0 tvh-epg="disable" tvg-id="ongolf" tvg-logo="https://i.imgur.com/BGF2I58.png" tvg-chno="34",ON Golf
 rtp://@232.84.3.244:11386
-#EXTINF:0 tvg-id="oninfotv" tvg-logo="https://i.imgur.com/jp57P0v.png" tvg-chno="35",ON Info TV
+#EXTINF:0 tvh-epg="disable" tvg-id="oninfotv" tvg-logo="https://i.imgur.com/jp57P0v.png" tvg-chno="35",ON Info TV
 rtp://@232.84.3.73:11614
-#EXTINF:0 tvg-id="onkids" tvg-logo="https://i.imgur.com/Y2SzhHG.png" tvg-chno="36",ON Kids
+#EXTINF:0 tvh-epg="disable" tvg-id="onkids" tvg-logo="https://i.imgur.com/Y2SzhHG.png" tvg-chno="36",ON Kids
 rtp://@232.84.3.41:11806
-#EXTINF:0 tvg-id="onlife" tvg-logo="https://i.imgur.com/2xT5HFx.png" tvg-chno="37",ON Life
+#EXTINF:0 tvh-epg="disable" tvg-id="onlife" tvg-logo="https://i.imgur.com/2xT5HFx.png" tvg-chno="37",ON Life
 rtp://@232.84.3.40:11812
-#EXTINF:0 tvg-id="onmovies" tvg-logo="https://i.imgur.com/765Y3jw.png" tvg-chno="38",ON Movies
+#EXTINF:0 tvh-epg="disable" tvg-id="onmovies" tvg-logo="https://i.imgur.com/765Y3jw.png" tvg-chno="38",ON Movies
 rtp://@232.84.2.190:10924
-#EXTINF:0 tvg-id="onmusic" tvg-logo="https://i.imgur.com/45BXPY3.png" tvg-chno="39",ON Music
+#EXTINF:0 tvh-epg="disable" tvg-id="onmusic" tvg-logo="https://i.imgur.com/45BXPY3.png" tvg-chno="39",ON Music
 rtp://@232.84.3.70:11632
-#EXTINF:0 tvg-id="ono2tv" tvg-logo="https://i.imgur.com/nqwVkmM.png" tvg-chno="40",ON O2TV
+#EXTINF:0 tvh-epg="disable" tvg-id="ono2tv" tvg-logo="https://i.imgur.com/nqwVkmM.png" tvg-chno="40",ON O2TV
 rtp://@232.84.3.74:11608
-#EXTINF:0 tvg-id="onphimviet" tvg-logo="https://i.imgur.com/MPNlpzb.png" tvg-chno="41",ON Phim Việt
+#EXTINF:0 tvh-epg="disable" tvg-id="onphimviet" tvg-logo="https://i.imgur.com/MPNlpzb.png" tvg-chno="41",ON Phim Việt
 rtp://@232.84.3.77:11590
-#EXTINF:0 tvg-id="onsports" tvg-logo="https://i.imgur.com/moYwxwf.png" tvg-chno="42",ON Sports
+#EXTINF:0 tvh-epg="disable" tvg-id="onsports" tvg-logo="https://i.imgur.com/moYwxwf.png" tvg-chno="42",ON Sports
 rtp://@232.84.3.242:11374
-#EXTINF:0 tvg-id="onsportsnews" tvg-logo="https://i.imgur.com/wpRXpJg.png" tvg-chno="43",ON Sports News
+#EXTINF:0 tvh-epg="disable" tvg-id="onsportsnews" tvg-logo="https://i.imgur.com/wpRXpJg.png" tvg-chno="43",ON Sports News
 rtp://@232.84.2.193:10942
-#EXTINF:0 tvg-id="onsportsplus" tvg-logo="https://i.imgur.com/cFs8OVb.png" tvg-chno="44",ON Sports+
+#EXTINF:0 tvh-epg="disable" tvg-id="onsportsplus" tvg-logo="https://i.imgur.com/cFs8OVb.png" tvg-chno="44",ON Sports+
 rtp://@232.84.3.75:11602
-#EXTINF:0 tvg-id="onstyle" tvg-logo="https://i.imgur.com/6LQ0Z1O.png" tvg-chno="45",ON Style TV
+#EXTINF:0 tvh-epg="disable" tvg-id="onstyle" tvg-logo="https://i.imgur.com/6LQ0Z1O.png" tvg-chno="45",ON Style TV
 rtp://@232.84.3.71:11626
-#EXTINF:0 tvg-id="ontrending" tvg-logo="https://i.imgur.com/hHYzxmS.png" tvg-chno="46",ON Trending TV
+#EXTINF:0 tvh-epg="disable" tvg-id="ontrending" tvg-logo="https://i.imgur.com/hHYzxmS.png" tvg-chno="46",ON Trending TV
 rtp://@232.84.3.69:11638
-#EXTINF:0 tvg-id="onvfamily" tvg-logo="https://i.imgur.com/R82M53x.png" tvg-chno="47",ON VFamily
+#EXTINF:0 tvh-epg="disable" tvg-id="onvfamily" tvg-logo="https://i.imgur.com/R82M53x.png" tvg-chno="47",ON VFamily
 rtp://@232.84.3.68:11644
-#EXTINF:0 tvg-id="onviedramas" tvg-logo="https://i.imgur.com/n7QICK7.png" tvg-chno="48",ON Vie Dramas
+#EXTINF:0 tvh-epg="disable" tvg-id="onviedramas" tvg-logo="https://i.imgur.com/n7QICK7.png" tvg-chno="48",ON Vie Dramas
 rtp://@232.84.3.218:11230
-#EXTINF:0 tvg-id="onviegiaitri" tvg-logo="https://i.imgur.com/7GSKm46.png" tvg-chno="49",ON Vie Giải Trí
+#EXTINF:0 tvh-epg="disable" tvg-id="onviegiaitri" tvg-logo="https://i.imgur.com/7GSKm46.png" tvg-chno="49",ON Vie Giải Trí
 rtp://@232.84.3.78:11584
-#EXTINF:0 tvg-id="abcaustralia" tvg-logo="https://i.imgur.com/UI80qhw.png" tvg-chno="50",ABC Australia
+#EXTINF:0 tvh-epg="disable" tvg-id="abcaustralia" tvg-logo="https://i.imgur.com/UI80qhw.png" tvg-chno="50",ABC Australia
 rtp://@232.84.3.125:10434
-#EXTINF:0 tvg-id="axnhd" tvg-logo="https://i.imgur.com/Rwm7Lod.png" tvg-chno="51",AXN
+#EXTINF:0 tvh-epg="disable" tvg-id="axnhd" tvg-logo="https://i.imgur.com/Rwm7Lod.png" tvg-chno="51",AXN
 rtp://@232.84.3.121:10660
-#EXTINF:0 tvg-id="animalhd" tvg-logo="https://i.imgur.com/TBgGuJy.png" tvg-chno="52",Animal Planet
+#EXTINF:0 tvh-epg="disable" tvg-id="animalhd" tvg-logo="https://i.imgur.com/TBgGuJy.png" tvg-chno="52",Animal Planet
 rtp://@232.84.3.61:11686
-#EXTINF:0 tvg-id="afnhd" tvg-logo="https://i.imgur.com/KL9oaqc.png" tvg-chno="53",Asian Food Network
+#EXTINF:0 tvh-epg="disable" tvg-id="afnhd" tvg-logo="https://i.imgur.com/KL9oaqc.png" tvg-chno="53",Asian Food Network
 rtp://@232.84.2.129:9570
-#EXTINF:0 tvg-id="bbccbeebies" tvg-logo="https://i.imgur.com/0t99xJZ.png" tvg-chno="54",BBC CBeeBies
+#EXTINF:0 tvh-epg="disable" tvg-id="bbccbeebies" tvg-logo="https://i.imgur.com/0t99xJZ.png" tvg-chno="54",BBC CBeeBies
 rtp://@232.84.3.65:11662
-#EXTINF:0 tvg-id="bbcearth" tvg-logo="https://i.imgur.com/qUiM77S.png" tvg-chno="55",BBC Earth
+#EXTINF:0 tvh-epg="disable" tvg-id="bbcearth" tvg-logo="https://i.imgur.com/qUiM77S.png" tvg-chno="55",BBC Earth
 rtp://@232.84.3.226:11278
-#EXTINF:0 tvg-id="bbclifestyle" tvg-logo="https://i.imgur.com/i7aYwdZ.png" tvg-chno="56",BBC Lifestyle
+#EXTINF:0 tvh-epg="disable" tvg-id="bbclifestyle" tvg-logo="https://i.imgur.com/i7aYwdZ.png" tvg-chno="56",BBC Lifestyle
 rtp://@232.84.3.225:11272
-#EXTINF:0 tvg-id="bbcworldnews" tvg-logo="https://i.imgur.com/hsByQfe.png" tvg-chno="57",BBC News
+#EXTINF:0 tvh-epg="disable" tvg-id="bbcworldnews" tvg-logo="https://i.imgur.com/hsByQfe.png" tvg-chno="57",BBC News
 rtp://@232.84.3.224:11266
-#EXTINF:0 tvg-id="bloomberg" tvg-logo="https://i.imgur.com/rxFZgIK.png" tvg-chno="58",Bloomberg
+#EXTINF:0 tvh-epg="disable" tvg-id="bloomberg" tvg-logo="https://i.imgur.com/rxFZgIK.png" tvg-chno="58",Bloomberg
 rtp://@232.84.3.157:10696
-#EXTINF:0 tvg-id="boxhits" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-chno="59",Box Hits
+#EXTINF:0 tvh-epg="disable" tvg-id="boxhits" tvg-logo="https://i.imgur.com/kL9ubfw.png" tvg-chno="59",Box Hits
 rtp://@232.84.1.77:8436
-#EXTINF:0 tvg-id="cna" tvg-logo="https://i.imgur.com/RIQE8kA.png" tvg-chno="60",CNA
+#EXTINF:0 tvh-epg="disable" tvg-id="cna" tvg-logo="https://i.imgur.com/RIQE8kA.png" tvg-chno="60",CNA
 rtp://@232.84.2.55:10540
-#EXTINF:0 tvg-id="cnbc" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNBC.png" tvg-chno="61",CNBC
+#EXTINF:0 tvh-epg="disable" tvg-id="cnbc" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNBC.png" tvg-chno="61",CNBC
 rtp://@232.84.3.179:10488
-#EXTINF:0 tvg-id="cnn" tvg-logo="https://i.imgur.com/RCd9AM9.png" tvg-chno="62",CNN
+#EXTINF:0 tvh-epg="disable" tvg-id="cnn" tvg-logo="https://i.imgur.com/RCd9AM9.png" tvg-chno="62",CNN
 rtp://@232.84.3.153:10690
-#EXTINF:0 tvg-id="cartoonhd" tvg-logo="https://i.imgur.com/6oXQdBZ.png" tvg-chno="63",Cartoon Network
+#EXTINF:0 tvh-epg="disable" tvg-id="cartoonhd" tvg-logo="https://i.imgur.com/6oXQdBZ.png" tvg-chno="63",Cartoon Network
 rtp://@232.84.3.62:11680
-#EXTINF:0 tvg-id="cinemaworldhd" tvg-logo="https://i.imgur.com/vFVxJx4.png" tvg-chno="64",Cinema World
+#EXTINF:0 tvh-epg="disable" tvg-id="cinemaworldhd" tvg-logo="https://i.imgur.com/vFVxJx4.png" tvg-chno="64",Cinema World
 rtp://@232.84.3.64:11668
-#EXTINF:0 tvg-id="cinemaxhd" tvg-logo="https://i.imgur.com/NzROY7r.png" tvg-chno="65",Cinemax
+#EXTINF:0 tvh-epg="disable" tvg-id="cinemaxhd" tvg-logo="https://i.imgur.com/NzROY7r.png" tvg-chno="65",Cinemax
 rtp://@232.84.3.117:10654
-#EXTINF:0 tvg-id="dw" tvg-logo="https://i.imgur.com/Ppi36a4.png" tvg-chno="66",DW
+#EXTINF:0 tvh-epg="disable" tvg-id="dw" tvg-logo="https://i.imgur.com/Ppi36a4.png" tvg-chno="66",DW
 rtp://@232.84.2.233:10416
-#EXTINF:0 tvg-id="davinci" tvg-logo="https://i.imgur.com/t9fzARL.png" tvg-chno="67",Da Vinci
+#EXTINF:0 tvh-epg="disable" tvg-id="davinci" tvg-logo="https://i.imgur.com/t9fzARL.png" tvg-chno="67",Da Vinci
 rtp://@232.84.2.131:9582
-#EXTINF:0 tvg-id="discoveryasiahd" tvg-logo="https://i.imgur.com/STCTI1F.png" tvg-chno="68",Discovery Asia
+#EXTINF:0 tvh-epg="disable" tvg-id="discoveryasiahd" tvg-logo="https://i.imgur.com/STCTI1F.png" tvg-chno="68",Discovery Asia
 rtp://@232.84.3.219:11236
-#EXTINF:0 tvg-id="discoveryhd" tvg-logo="https://i.imgur.com/2JR5vSZ.png" tvg-chno="69",Discovery
+#EXTINF:0 tvh-epg="disable" tvg-id="discoveryhd" tvg-logo="https://i.imgur.com/2JR5vSZ.png" tvg-chno="69",Discovery
 rtp://@232.84.3.132:10528
-#EXTINF:0 tvg-id="dmax" tvg-logo="https://i.imgur.com/vHmt91V.png" tvg-chno="70",DMAX
+#EXTINF:0 tvh-epg="disable" tvg-id="dmax" tvg-logo="https://i.imgur.com/vHmt91V.png" tvg-chno="70",DMAX
 rtp://@232.84.1.1:7980
-#EXTINF:0 tvg-id="dragontv" tvg-logo="https://i.imgur.com/OKvk2mU.png" tvg-chno="71",Dragon TV
+#EXTINF:0 tvh-epg="disable" tvg-id="dragontv" tvg-logo="https://i.imgur.com/OKvk2mU.png" tvg-chno="71",Dragon TV
 rtp://@232.84.3.185:11032
-#EXTINF:0 tvg-id="dreamworks" tvg-logo="https://i.imgur.com/N69Cori.png" tvg-chno="72",Dreamworks
+#EXTINF:0 tvh-epg="disable" tvg-id="dreamworks" tvg-logo="https://i.imgur.com/N69Cori.png" tvg-chno="72",Dreamworks
 rtp://@232.84.3.227:11284
-#EXTINF:0 tvg-id="fashionhd" tvg-logo="https://i.imgur.com/ALDt1JX.png" tvg-chno="73",FashionTV
+#EXTINF:0 tvh-epg="disable" tvg-id="fashionhd" tvg-logo="https://i.imgur.com/ALDt1JX.png" tvg-chno="73",FashionTV
 rtp://@232.84.2.52:10522
-#EXTINF:0 tvg-id="france24eng" tvg-logo="https://i.imgur.com/YF2zMTz.png" tvg-chno="74",France 24
+#EXTINF:0 tvh-epg="disable" tvg-id="france24eng" tvg-logo="https://i.imgur.com/YF2zMTz.png" tvg-chno="74",France 24
 rtp://@232.84.2.151:10726
-#EXTINF:0 tvg-id="hbohd" tvg-logo="https://i.imgur.com/7nIUtCU.png" tvg-chno="75",HBO
+#EXTINF:0 tvh-epg="disable" tvg-id="hbohd" tvg-logo="https://i.imgur.com/7nIUtCU.png" tvg-chno="75",HBO
 rtp://@232.84.3.101:10648
-#EXTINF:0 tvg-id="hollywood" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Hollywood_Classics.png" tvg-chno="76",Hollywood Classics
+#EXTINF:0 tvh-epg="disable" tvg-id="hollywood" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Hollywood_Classics.png" tvg-chno="76",Hollywood Classics
 rtp://@232.84.1.58:8328
-#EXTINF:0 tvg-id="kbsworld" tvg-logo="https://i.imgur.com/vylHBC8.png" tvg-chno="77",KBS World
+#EXTINF:0 tvh-epg="disable" tvg-id="kbsworld" tvg-logo="https://i.imgur.com/vylHBC8.png" tvg-chno="77",KBS World
 rtp://@232.84.2.136:9612
-#EXTINF:0 tvg-id="musicbox" tvg-logo="https://i.imgur.com/DoCK1GY.png" tvg-chno="78",Music Box
+#EXTINF:0 tvh-epg="disable" tvg-id="musicbox" tvg-logo="https://i.imgur.com/DoCK1GY.png" tvg-chno="78",Music Box
 rtp://@232.84.1.13:8052
-#EXTINF:0 tvg-id="nhkworld" tvg-logo="https://i.imgur.com/Et3vExm.png" tvg-chno="79",NHK World Japan
+#EXTINF:0 tvh-epg="disable" tvg-id="nhkworld" tvg-logo="https://i.imgur.com/Et3vExm.png" tvg-chno="79",NHK World Japan
 rtp://@232.84.1.72:8406
-#EXTINF:0 tvg-id="outdoorhd" tvg-logo="https://i.imgur.com/x4zXtYX.png" tvg-chno="80",Outdoor
+#EXTINF:0 tvh-epg="disable" tvg-id="outdoorhd" tvg-logo="https://i.imgur.com/x4zXtYX.png" tvg-chno="80",Outdoor
 rtp://@232.84.1.107:10218
-#EXTINF:0 tvg-id="spotv1" tvg-logo="https://i.imgur.com/hXYkO7B.png" tvg-chno="81",SPOTV
+#EXTINF:0 tvh-epg="disable" tvg-id="spotv1" tvg-logo="https://i.imgur.com/hXYkO7B.png" tvg-chno="81",SPOTV
 rtp://@232.84.3.49:11758
-#EXTINF:0 tvg-id="spotv2" tvg-logo="https://i.imgur.com/EBKmDBi.png" tvg-chno="82",SPOTV2
+#EXTINF:0 tvh-epg="disable" tvg-id="spotv2" tvg-logo="https://i.imgur.com/EBKmDBi.png" tvg-chno="82",SPOTV2
 rtp://@232.84.3.129:10672
-#EXTINF:0 tvg-id="tlchd" tvg-logo="https://i.imgur.com/ZStxdQI.png" tvg-chno="83",Travel Living
+#EXTINF:0 tvh-epg="disable" tvg-id="tlchd" tvg-logo="https://i.imgur.com/ZStxdQI.png" tvg-chno="83",Travel Living
 rtp://@232.84.3.156:10708
-#EXTINF:0 tvg-id="warnertvhd" tvg-logo="https://i.imgur.com/B9AVT2i.png" tvg-chno="84",WBTV
+#EXTINF:0 tvh-epg="disable" tvg-id="warnertvhd" tvg-logo="https://i.imgur.com/B9AVT2i.png" tvg-chno="84",WBTV
 rtp://@232.84.3.63:11674
-#EXTINF:0 tvg-id="woman" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/WOMAN.png" tvg-chno="85",Woman
+#EXTINF:0 tvh-epg="disable" tvg-id="woman" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/WOMAN.png" tvg-chno="85",Woman
 rtp://@232.84.1.59:8334
